@@ -1,48 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="418" viewBox="0 0 1140 418" data-total-bytes="60918472" data-comparison-hours="24" data-observed-at="2026-12-22T19:01:52.255Z" data-baseline-commit="00eeca408f58614150b749c9904e54435d052107" data-baseline-at="2026-12-21T21:36:18.141Z" role="img" aria-labelledby="title description">
-<title id="title">All Languages · Usage · 2026-12-23 03:01:52 UTC+8</title>
-<desc id="description">Language shares and code sizes across all owned public and private repositories. Changes are percentage-point differences from the real observation nearest to 24 hours ago, within a six-hour tolerance on either side. This image was observed at 2026-12-22T19:01:52.255Z; comparison snapshot: 2026-12-21T21:36:18.141Z, 21.43 hours earlier. Forked and archived repositories are included.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="418" viewBox="0 0 1140 418" data-total-bytes="60943189" data-comparison-hours="24" data-observed-at="2026-12-23T00:17:02.060Z" data-baseline-commit="00eeca408f58614150b749c9904e54435d052107" data-baseline-at="2026-12-21T21:36:18.141Z" role="img" aria-labelledby="title description">
+<title id="title">All Languages · Usage · 2026-12-23 08:17:02 UTC+8</title>
+<desc id="description">Language shares and code sizes across all owned public and private repositories. Changes are percentage-point differences from the real observation nearest to 24 hours ago, within a six-hour tolerance on either side. This image was observed at 2026-12-23T00:17:02.060Z; comparison snapshot: 2026-12-21T21:36:18.141Z, 26.68 hours earlier. Forked and archived repositories are included.</desc>
 <g font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Microsoft YaHei, PingFang SC, Noto Sans CJK SC, Arial, sans-serif">
 <text x="24" y="33" fill="#f0f6fc" font-size="22" font-weight="600">Languages</text>
 <defs><clipPath id="bar"><rect x="24" y="52" width="1092" height="11" rx="5.5"/></clipPath></defs>
 <rect x="24" y="52" width="1092" height="11" rx="5.5" fill="#21262d"/>
 <g clip-path="url(#bar)">
-<rect class="bar-segment" data-language="SVG" data-share="0.6653764066833455" data-bytes="40533714" x="24.000000" y="52" width="726.591036" height="11" fill="#FF9900"/>
-<rect class="bar-segment" data-language="JSON" data-share="0.05822916897849966" data-bytes="3547232" x="750.591036" y="52" width="63.586253" height="11" fill="#292929"/>
-<rect class="bar-segment" data-language="JavaScript" data-share="0.04869078134461416" data-bytes="2966168" x="814.177289" y="52" width="53.170333" height="11" fill="#F1E05A"/>
-<rect class="bar-segment" data-language="QML" data-share="0.04151609383767866" data-bytes="2529097" x="867.347622" y="52" width="45.335574" height="11" fill="#44A51C"/>
-<rect class="bar-segment" data-language="Java" data-share="0.02845670521742568" data-bytes="1733539" x="912.683196" y="52" width="31.074722" height="11" fill="#B07219"/>
-<rect class="bar-segment" data-language="Python" data-share="0.02673417350323560" data-bytes="1628605" x="943.757918" y="52" width="29.193717" height="11" fill="#3572A5"/>
-<rect class="bar-segment" data-language="C#" data-share="0.02273878438710675" data-bytes="1385212" x="972.951636" y="52" width="24.830753" height="11" fill="#7355DD"/>
-<rect class="bar-segment" data-language="Rust" data-share="0.02108186495550972" data-bytes="1284275" x="997.782388" y="52" width="23.021397" height="11" fill="#DEA584"/>
-<rect class="bar-segment" data-language="C" data-share="0.02010419762334157" data-bytes="1224717" x="1020.803785" y="52" width="21.953784" height="11" fill="#555555"/>
-<rect class="bar-segment" data-language="C++" data-share="0.01874746628575976" data-bytes="1142067" x="1042.757569" y="52" width="20.472233" height="11" fill="#F34B7D"/>
-<rect class="bar-segment" data-language="Markdown" data-share="0.01612218704369341" data-bytes="982139" x="1063.229802" y="52" width="17.605428" height="11" fill="#083FA1"/>
-<rect class="bar-segment" data-language="TypeScript" data-share="0.006913781422488732" data-bytes="421177" x="1080.835230" y="52" width="7.549849" height="11" fill="#3178C6"/>
-<rect class="bar-segment" data-language="PowerShell" data-share="0.005249294499704457" data-bytes="319779" x="1088.385080" y="52" width="5.732230" height="11" fill="#012456"/>
-<rect class="bar-segment" data-language="HTML" data-share="0.004455479448007166" data-bytes="271421" x="1094.117309" y="52" width="4.865384" height="11" fill="#E34C26"/>
-<rect class="bar-segment" data-language="CSS" data-share="0.003892710900562312" data-bytes="237138" x="1098.982693" y="52" width="4.250840" height="11" fill="#663399"/>
-<rect class="bar-segment" data-language="Text" data-share="0.002725134011897081" data-bytes="166011" x="1103.233533" y="52" width="2.975846" height="11" fill="#EDEDED"/>
-<rect class="bar-segment" data-language="TSV" data-share="0.002612902043898934" data-bytes="159174" x="1106.209379" y="52" width="2.853289" height="11" fill="#237346"/>
-<rect class="bar-segment" data-language="XML" data-share="0.002295970260055111" data-bytes="139867" x="1109.062668" y="52" width="2.507200" height="11" fill="#0060AC"/>
-<rect class="bar-segment" data-language="Ignore List" data-share="0.001889197089513342" data-bytes="115087" x="1111.569868" y="52" width="2.063003" height="11" fill="#000000"/>
-<rect class="bar-segment" data-language="Lua" data-share="0.001390153055710261" data-bytes="84686" x="1113.632871" y="52" width="1.518047" height="11" fill="#000080"/>
-<rect class="bar-segment" data-language="INI" data-share="0.0003438365952448709" data-bytes="20946" x="1115.150918" y="52" width="0.375470" height="11" fill="#D1DBE0"/>
-<rect class="bar-segment" data-language="CMake" data-share="0.0002414702719398477" data-bytes="14710" x="1115.526388" y="52" width="0.263686" height="11" fill="#DA3434"/>
-<rect class="bar-segment" data-language="HLSL" data-share="0.0001140540754206704" data-bytes="6948" x="1115.790073" y="52" width="0.124547" height="11" fill="#AACE60"/>
-<rect class="bar-segment" data-language="Batchfile" data-share="0.00006940423587774822" data-bytes="4228" x="1115.914620" y="52" width="0.075789" height="11" fill="#C1F12E"/>
-<rect class="bar-segment" data-language="Git Attributes" data-share="0.000004645553158326098" data-bytes="283" x="1115.990410" y="52" width="0.005073" height="11" fill="#F44D27"/>
-<rect class="bar-segment" data-language="YAML" data-share="0.000004136676310594264" data-bytes="252" x="1115.995483" y="52" width="0.004517" height="11" fill="#CB171E"/>
-<path class="bar-divider" d="M750.591036 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M814.177289 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M867.347622 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M912.683196 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M943.757918 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M972.951636 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M997.782388 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M1020.803785 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M1042.757569 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M1063.229802 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
-<path class="bar-divider" d="M1080.835230 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<rect class="bar-segment" data-language="SVG" data-share="0.6651065470170916" data-bytes="40533714" x="24.000000" y="52" width="726.296349" height="11" fill="#FF9900"/>
+<rect class="bar-segment" data-language="JSON" data-share="0.05820555271566114" data-bytes="3547232" x="750.296349" y="52" width="63.560464" height="11" fill="#292929"/>
+<rect class="bar-segment" data-language="JavaScript" data-share="0.04867103360803781" data-bytes="2966168" x="813.856813" y="52" width="53.148769" height="11" fill="#F1E05A"/>
+<rect class="bar-segment" data-language="QML" data-share="0.04149925597099948" data-bytes="2529097" x="867.005582" y="52" width="45.317188" height="11" fill="#44A51C"/>
+<rect class="bar-segment" data-language="Java" data-share="0.02844516390502637" data-bytes="1733539" x="912.322769" y="52" width="31.062119" height="11" fill="#B07219"/>
+<rect class="bar-segment" data-language="Python" data-share="0.02672333080567871" data-bytes="1628605" x="943.384888" y="52" width="29.181877" height="11" fill="#3572A5"/>
+<rect class="bar-segment" data-language="C#" data-share="0.02313482479559775" data-bytes="1409910" x="972.566765" y="52" width="25.263229" height="11" fill="#7355DD"/>
+<rect class="bar-segment" data-language="Rust" data-share="0.02107331468984992" data-bytes="1284275" x="997.829994" y="52" width="23.012060" height="11" fill="#DEA584"/>
+<rect class="bar-segment" data-language="C" data-share="0.02009604387456652" data-bytes="1224717" x="1020.842054" y="52" width="21.944880" height="11" fill="#555555"/>
+<rect class="bar-segment" data-language="C++" data-share="0.01873986279254274" data-bytes="1142067" x="1042.786934" y="52" width="20.463930" height="11" fill="#F34B7D"/>
+<rect class="bar-segment" data-language="Markdown" data-share="0.01611564829664559" data-bytes="982139" x="1063.250864" y="52" width="17.598288" height="11" fill="#083FA1"/>
+<rect class="bar-segment" data-language="TypeScript" data-share="0.006910977369431717" data-bytes="421177" x="1080.849152" y="52" width="7.546787" height="11" fill="#3178C6"/>
+<rect class="bar-segment" data-language="PowerShell" data-share="0.005247165520005853" data-bytes="319779" x="1088.395939" y="52" width="5.729905" height="11" fill="#012456"/>
+<rect class="bar-segment" data-language="HTML" data-share="0.004453672419406867" data-bytes="271421" x="1094.125844" y="52" width="4.863410" height="11" fill="#E34C26"/>
+<rect class="bar-segment" data-language="CSS" data-share="0.003891132116502797" data-bytes="237138" x="1098.989254" y="52" width="4.249116" height="11" fill="#663399"/>
+<rect class="bar-segment" data-language="Text" data-share="0.002724028767185124" data-bytes="166011" x="1103.238370" y="52" width="2.974639" height="11" fill="#EDEDED"/>
+<rect class="bar-segment" data-language="TSV" data-share="0.002611842317605007" data-bytes="159174" x="1106.213010" y="52" width="2.852132" height="11" fill="#237346"/>
+<rect class="bar-segment" data-language="XML" data-share="0.002295039073193232" data-bytes="139867" x="1109.065142" y="52" width="2.506183" height="11" fill="#0060AC"/>
+<rect class="bar-segment" data-language="Ignore List" data-share="0.001888430879453978" data-bytes="115087" x="1111.571324" y="52" width="2.062167" height="11" fill="#000000"/>
+<rect class="bar-segment" data-language="Lua" data-share="0.001389589245157486" data-bytes="84686" x="1113.633491" y="52" width="1.517431" height="11" fill="#000080"/>
+<rect class="bar-segment" data-language="INI" data-share="0.0003436971439088952" data-bytes="20946" x="1115.150922" y="52" width="0.375317" height="11" fill="#D1DBE0"/>
+<rect class="bar-segment" data-language="CMake" data-share="0.0002413723377685405" data-bytes="14710" x="1115.526239" y="52" width="0.263579" height="11" fill="#DA3434"/>
+<rect class="bar-segment" data-language="HLSL" data-share="0.0001140078180024350" data-bytes="6948" x="1115.789818" y="52" width="0.124497" height="11" fill="#AACE60"/>
+<rect class="bar-segment" data-language="Batchfile" data-share="0.00006968785305934679" data-bytes="4247" x="1115.914315" y="52" width="0.076099" height="11" fill="#C1F12E"/>
+<rect class="bar-segment" data-language="Git Attributes" data-share="0.000004643669040686400" data-bytes="283" x="1115.990414" y="52" width="0.005071" height="11" fill="#F44D27"/>
+<rect class="bar-segment" data-language="YAML" data-share="0.000004134998580399198" data-bytes="252" x="1115.995485" y="52" width="0.004515" height="11" fill="#CB171E"/>
+<path class="bar-divider" d="M750.296349 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M813.856813 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M867.005582 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M912.322769 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M943.384888 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M972.566765 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M997.829994 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M1020.842054 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M1042.786934 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M1063.250864 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
+<path class="bar-divider" d="M1080.849152 52.6V62.4" stroke="#0d1117" stroke-width="1.2"/>
 </g>
 <circle class="legend-dot" cx="30" cy="91" r="6" fill="#FF9900" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
 <text class="legend-label" data-language="SVG" data-change-pp="-1.5" x="46" y="96" font-size="18"><tspan class="language-name" x="46" fill="#f0f6fc" font-weight="600">SVG</tspan><tspan class="language-share" x="204" text-anchor="end" fill="#9198a1" font-size="17">66.5%</tspan><tspan class="language-separator" x="214" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="228" fill="#9198a1" font-size="17">38.7 MiB</tspan><tspan class="language-change" x="322" fill="#f85149" font-size="17">▼ 1.5%</tspan></text>
@@ -51,7 +51,7 @@
 <circle class="legend-dot" cx="758" cy="91" r="6" fill="#F1E05A" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
 <text class="legend-label" data-language="JavaScript" data-change-pp="0.9" x="774" y="96" font-size="18"><tspan class="language-name" x="774" fill="#f0f6fc" font-weight="600">JavaScript</tspan><tspan class="language-share" x="932" text-anchor="end" fill="#9198a1" font-size="17">4.9%</tspan><tspan class="language-separator" x="942" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="956" fill="#9198a1" font-size="17">2.8 MiB</tspan><tspan class="language-change" x="1050" fill="#3fb950" font-size="17">▲ 0.9%</tspan></text>
 <circle class="legend-dot" cx="30" cy="125" r="6" fill="#44A51C" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
-<text class="legend-label" data-language="QML" data-change-pp="-0.1" x="46" y="130" font-size="18"><tspan class="language-name" x="46" fill="#f0f6fc" font-weight="600">QML</tspan><tspan class="language-share" x="204" text-anchor="end" fill="#9198a1" font-size="17">4.2%</tspan><tspan class="language-separator" x="214" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="228" fill="#9198a1" font-size="17">2.4 MiB</tspan><tspan class="language-change" x="322" fill="#f85149" font-size="17">▼ 0.1%</tspan></text>
+<text class="legend-label" data-language="QML" data-change-pp="-0.1" x="46" y="130" font-size="18"><tspan class="language-name" x="46" fill="#f0f6fc" font-weight="600">QML</tspan><tspan class="language-share" x="204" text-anchor="end" fill="#9198a1" font-size="17">4.1%</tspan><tspan class="language-separator" x="214" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="228" fill="#9198a1" font-size="17">2.4 MiB</tspan><tspan class="language-change" x="322" fill="#f85149" font-size="17">▼ 0.1%</tspan></text>
 <circle class="legend-dot" cx="394" cy="125" r="6" fill="#B07219" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
 <text class="legend-label" data-language="Java" data-change-pp="-0.1" x="410" y="130" font-size="18"><tspan class="language-name" x="410" fill="#f0f6fc" font-weight="600">Java</tspan><tspan class="language-share" x="568" text-anchor="end" fill="#9198a1" font-size="17">2.8%</tspan><tspan class="language-separator" x="578" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="592" fill="#9198a1" font-size="17">1.7 MiB</tspan><tspan class="language-change" x="686" fill="#f85149" font-size="17">▼ 0.1%</tspan></text>
 <circle class="legend-dot" cx="758" cy="125" r="6" fill="#3572A5" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
@@ -96,6 +96,6 @@
 <text class="legend-label" data-language="Git Attributes" data-change-pp="0" x="46" y="368" font-size="18"><tspan class="language-name" x="46" fill="#f0f6fc" font-weight="600" textLength="100" lengthAdjust="spacingAndGlyphs">Git Attributes</tspan><tspan class="language-share" x="204" text-anchor="end" fill="#9198a1" font-size="17">&lt;0.1%</tspan><tspan class="language-separator" x="214" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="228" fill="#9198a1" font-size="17">283 B</tspan></text>
 <circle class="legend-dot" cx="394" cy="363" r="6" fill="#CB171E" stroke="#f0f6fc" stroke-opacity="0.35" stroke-width="0.7"/>
 <text class="legend-label" data-language="YAML" data-change-pp="0" x="410" y="368" font-size="18"><tspan class="language-name" x="410" fill="#f0f6fc" font-weight="600">YAML</tspan><tspan class="language-share" x="568" text-anchor="end" fill="#9198a1" font-size="17">&lt;0.1%</tspan><tspan class="language-separator" x="578" fill="#9198a1" font-size="17">·</tspan><tspan class="language-size" x="592" fill="#9198a1" font-size="17">252 B</tspan></text>
-<text x="24" y="400" font-size="14" fill="#9198a1">All Languages · Usage · 2026-12-23 03:01:52 UTC+8</text>
+<text x="24" y="400" font-size="14" fill="#9198a1">All Languages · Usage · 2026-12-23 08:17:02 UTC+8</text>
 </g>
 </svg>
